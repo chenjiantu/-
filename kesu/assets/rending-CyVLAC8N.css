@@ -1,0 +1,29 @@
+.rd_body[data-v-e8f88539] {
+    background-image: url(/kesu/assets/rd_bg-BdNk1y-5.jpg);
+    background-size: 100% auto;
+    background-repeat: repeat-y;
+    margin: 0;
+    padding: 0 1.09375rem
+}
+
+.tag[data-v-e8f88539] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #5abb56;
+    padding: 5px;
+    border: 1px solid #5ABB56;
+    border-radius: 10000px;
+    height: 10px;
+    overflow: hidden
+}
+
+.tag uni-text[data-v-e8f88539] {
+    font-size: 14px
+}
+
+.line[data-v-e8f88539] {
+    border-bottom: .5px solid #ccc;
+    width: 100%;
+    height: 50px
+}
