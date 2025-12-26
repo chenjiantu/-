@@ -360,15 +360,11 @@ const w = t({
             _: 1
         }), m(F, {
             height: "20"
-        }), m(v, {
-            align: "center",
-            color: "#5ABB56",
-            text: "我也要加入可信企业",
-            suffixIcon: "arrow-right",
-            iconStyle: "color:#5ABB56;",
-            bold: "",
-            onClick: b[0] || (b[0] = t => V.show = !0)
-        }), m(F, {
+        }), 
+        // 临时隐藏"我也要加入可信企业"按钮，等webhook改好后恢复
+        // 恢复时取消下面的注释，删除这行注释即可：
+        // m(v, { align: "center", color: "#5ABB56", text: "我也要加入可信企业", suffixIcon: "arrow-right", iconStyle: "color:#5ABB56;", bold: "", onClick: b[0] || (b[0] = t => V.show = !0) }), 
+        m(F, {
             height: "50"
         }), m(z), m(L, {
             show: V.show,

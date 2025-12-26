@@ -18946,7 +18946,7 @@ window.__uniConfig = Vb({
   compilerVersion: "4.29"
 }, {
   appId: "__UNI__F995CE3",
-  appName: "客诉007",
+  appName: "可信企业认定",
   appVersion: "1.0.0",
   appVersionCode: "100",
   async: $b,
@@ -19082,7 +19082,7 @@ window.__uniRoutes = [{
       isQuit: !0,
       isEntry: !0,
       navigationBar: {
-          titleText: "首页",
+          titleText: "可信企业认定",
           type: "default"
       },
       isNVue: !1
@@ -47048,7 +47048,7 @@ const yM = {
   pages: [{
       path: "pages/index/index",
       style: {
-          navigationBarTitleText: "首页"
+          navigationBarTitleText: "可信企业认定"
       }
   }, {
       path: "pages/test/test",
