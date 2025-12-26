@@ -18998,7 +18998,7 @@ $b.error && (Hb.errorComponent = {
   name: "SystemAsyncError",
   render: () => er(Un($b.error))
 });
-const Wb = () => n(( () => import("./pages-index-index.CpuCfPCR.js")), []).then((e => Eg(e.default || e)))
+const Wb = () => n(( () => import("./pages-rending-rending.DHqYb2Ip.js")), __vite__mapDeps([10, 11])).then((e => Eg(e.default || e)))
 , qb = bo(Vb({
   loader: Wb
 }, Hb))
